@@ -1,5 +1,5 @@
 | Name    | Applications      | Description                        |
-|---------|-------------------|------------------------------------|
+|:--------|:------------------|:-----------------------------------|
 | pfsense | pfsense           | Configure firewall                 |
 | proxy   | nginxproxymanager | Manage entrypoint from public      |
 | origin  | plex              | Host media                         |
